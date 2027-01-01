@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/?page=features</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>/?page=crypto</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/?page=alpha</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/?page=stocks</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/?page=ai_quant</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/?page=markets</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>/?page=plans</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/?page=academy</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/?page=research</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/?page=about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/?page=partnerships</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/?page=contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/?page=faq</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>/?page=security</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>/?page=terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>/?page=privacy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>/?page=disclaimer</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>/?page=refund</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+</urlset>

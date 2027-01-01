@@ -1,0 +1,2315 @@
+MASTER DEVELOPMENT PROMPT: AI WORKFORCE, SEO AUTOMATION, APPROVAL MANAGEMENT, AFFILIATE & FINANCIAL REPORTING SYSTEM
+
+Project Context
+
+You are working on the existing AI Workforce HQ, developed under Zorted Labs.
+
+Your task is to upgrade the existing application with a production-ready AI Workforce Management, Automated SEO, Employee Communication, Approval Workflow, Affiliate & Referral Management, Subscription Billing, and Company-Wide Reporting System.
+
+This is an extension of the existing application. Before implementing anything, inspect the current source code, application architecture, database schema, authentication system, existing AI employee workflows, messaging system, SMTP integration, Telegram integration, subscription system, and admin dashboard.
+
+Important: Do not remove existing working features, redesign unrelated sections, or create duplicate modules. Integrate the new features into the existing architecture.
+
+The application must support multiple companies, departments, employees, AI employees, affiliates, customers, subscribers, and administrators with strict role-based permissions.
+
+MODULE 01 — AI SEO AUTOMATION CENTER
+
+Create a dedicated AI SEO Tools module that allows the company to perform automated SEO operations through external APIs.
+
+1.1 API Integration Management
+
+Create an SEO API integration management panel.
+
+Administrators should be able to:
+
+Add, edit, activate, deactivate, and delete SEO API integrations.
+
+Configure API keys and API endpoints.
+
+Set API authentication methods and headers.
+
+Configure API usage limits.
+
+Monitor API consumption and associated costs.
+
+Test API connections.
+
+View API errors and integration logs.
+
+Assign API integrations to specific companies or departments.
+
+Set monthly API budgets.
+
+Store credentials securely using encrypted server-side secret storage. Never expose API keys in frontend code, browser storage, or ordinary application logs.
+
+1.2 Automated SEO Features
+
+Build the following SEO tools, depending on the capabilities of the connected providers:
+
+Keyword Research
+
+Keyword discovery.
+
+Search volume.
+
+Keyword difficulty.
+
+CPC and competition data.
+
+Related keywords.
+
+Long-tail keyword suggestions.
+
+Search intent classification.
+
+Keyword clustering.
+
+Website SEO Audit
+
+Technical SEO audit.
+
+Broken link detection.
+
+Page speed analysis.
+
+Mobile-friendliness checks.
+
+Meta title and description analysis.
+
+Heading structure analysis.
+
+Canonical URL checks.
+
+Sitemap and robots.txt checks.
+
+Indexability analysis.
+
+Internal linking opportunities.
+
+AI Content Optimization
+
+AI-generated SEO titles.
+
+Meta descriptions.
+
+SEO-friendly headings.
+
+Content briefs.
+
+Keyword placement recommendations.
+
+Content readability analysis.
+
+Semantic keyword suggestions.
+
+Content gap analysis.
+
+Existing content improvement recommendations.
+
+Competitor SEO Analysis
+
+Competitor keyword research.
+
+Competitor backlink analysis.
+
+Ranking comparisons.
+
+Content gap identification.
+
+Competitor website audits.
+
+Rank Tracking
+
+Keyword ranking monitoring.
+
+Daily, weekly, and monthly ranking history.
+
+Ranking change notifications.
+
+Competitor ranking comparisons.
+
+1.3 SEO Automation Workflows
+
+Allow users to configure automated workflows such as:
+
+Automatically audit registered websites.
+
+Identify SEO problems.
+
+Generate an AI optimization report.
+
+Create recommended improvements.
+
+Submit proposed changes for approval.
+
+Execute approved changes through authorized integrations.
+
+Generate completion reports.
+
+Never automatically publish, modify live websites, purchase backlinks, or make externally visible changes without the required authorization.
+
+1.4 SEO Dashboard
+
+Display:
+
+Total websites monitored.
+
+Total SEO audits.
+
+Technical SEO issues.
+
+Keywords monitored.
+
+Ranking improvements and declines.
+
+Organic traffic metrics where available.
+
+API usage and costs.
+
+Pending SEO recommendations.
+
+Completed automation tasks.
+
+MODULE 02 — ADVANCED AI EMPLOYEE WORKFORCE
+
+Upgrade the existing AI employee system into a more capable AI Workforce Management Platform.
+
+Each AI employee should operate as a separate virtual employee with a dedicated identity, role, responsibilities, assigned company, department, permissions, and performance history.
+
+2.1 AI Employee Profiles
+
+Every AI employee must have:
+
+Employee name.
+
+Unique employee ID.
+
+Profile image or avatar.
+
+Designation.
+
+Department.
+
+Company assignment.
+
+Primary AI model.
+
+Backup AI model.
+
+Assigned responsibilities.
+
+Available tools.
+
+API permissions.
+
+Monthly token budget.
+
+Daily usage limits.
+
+Task history.
+
+Performance reports.
+
+Current status.
+
+Possible AI employee roles:
+
+AI CEO Assistant.
+
+AI Sales Executive.
+
+AI Customer Support Executive.
+
+AI Marketing Manager.
+
+AI SEO Specialist.
+
+AI Research Analyst.
+
+AI Business Analyst.
+
+AI Financial Assistant.
+
+AI HR Assistant.
+
+AI Project Manager.
+
+AI Social Media Manager.
+
+AI Subscription Manager.
+
+AI Lead Generation Specialist.
+
+AI Reporting Analyst.
+
+Administrators must be able to create custom AI employee roles.
+
+2.2 Central AI Employee Messaging System
+
+Create a unified messaging system where the CEO, administrator, authorized employees, and AI employees can communicate.
+
+The CEO should be able to open a conversation with any AI employee and:
+
+Assign tasks.
+
+Ask questions.
+
+Request business reports.
+
+Request research.
+
+Request marketing strategies.
+
+Request financial summaries.
+
+Request customer analysis.
+
+Request SEO audits.
+
+Request project updates.
+
+Ask the AI to prepare documents.
+
+Request recommendations.
+
+Assign recurring tasks.
+
+Each AI employee should have a separate conversation history and retain relevant company-specific context according to permissions.
+
+The messaging interface should support:
+
+Text messages.
+
+File attachments.
+
+PDF, DOCX, XLSX, CSV, and TXT reports.
+
+Task cards.
+
+Approval requests.
+
+Status updates.
+
+AI-generated reports.
+
+Conversation search.
+
+Message timestamps.
+
+Read receipts where appropriate.
+
+Task-related notifications.
+
+2.3 Mandatory AI Approval System
+
+This is a critical requirement: AI employees must not independently execute tasks that require authorization.
+
+Whenever an AI employee receives a task, it must first:
+
+Understand the requested task.
+
+Analyze the requirements.
+
+Prepare a proposed execution plan.
+
+Estimate the expected cost.
+
+Identify required tools and integrations.
+
+Identify possible risks.
+
+Estimate the expected completion time.
+
+Submit the plan for approval.
+
+Wait for an authorized human decision.
+
+Execute only after approval.
+
+Every approval request must contain:
+
+Task title.
+
+Requesting person.
+
+Assigned AI employee.
+
+Proposed execution plan.
+
+Expected outcome.
+
+Estimated AI token usage.
+
+Estimated API costs.
+
+Required permissions.
+
+Risk classification.
+
+Requested deadline.
+
+Approval status.
+
+Approval options:
+
+Approve.
+
+Reject.
+
+Request Changes.
+
+Modify Plan.
+
+Cancel Task.
+
+If rejected, the AI must not execute the task.
+
+If changes are requested, the AI must prepare a revised plan and submit it again.
+
+2.4 Approval Based on Task Risk
+
+Create configurable approval levels.
+
+Low-risk tasks:
+
+Internal research.
+
+Summarizing documents.
+
+Preparing internal reports.
+
+Drafting content.
+
+Medium-risk tasks:
+
+Sending internal notifications.
+
+Updating CRM records.
+
+Creating campaign drafts.
+
+Preparing customer communication.
+
+High-risk tasks:
+
+Sending external emails.
+
+Publishing content.
+
+Contacting customers.
+
+Modifying business records.
+
+Changing subscriptions.
+
+Making purchases.
+
+Executing financial operations.
+
+Modifying production systems.
+
+Administrators must configure which actions require approval, including whether certain low-risk tasks can be automatically executed.
+
+No AI employee may bypass approval restrictions through tool calls, alternate models, or another employee's permissions.
+
+2.5 Offline Approval and SMTP Email Notifications
+
+Create an approval notification fallback system.
+
+If an approval request is waiting and the assigned approver is offline, unavailable, or does not respond within the configured time:
+
+Generate an approval notification.
+
+Send an email through the configured SMTP server.
+
+Include the task information and approval request.
+
+Provide a secure link to the application.
+
+Allow the authorized user to review the request.
+
+Require authentication before approving or rejecting.
+
+Update the approval status in the application.
+
+Notify the AI employee of the decision.
+
+The email must not automatically approve the task.
+
+Email approval links must be secure, expiring, single-use where appropriate, and protected against unauthorized access.
+
+Support configurable escalation:
+
+First notification.
+
+Reminder notification.
+
+Escalation to another authorized approver.
+
+Final notification to the CEO or administrator.
+
+If the administrator, CEO, or employee is offline, notifications should be delivered to the configured authorized recipient.
+
+Maintain a complete approval audit trail.
+
+MODULE 03 — AI MODEL COST AND PERFORMANCE ANALYZER
+
+Create an AI Model Evaluation and Cost Optimization module.
+
+The objective is to determine which AI models are the cheapest and most suitable for the company's actual tasks.
+
+3.1 Employee Activity Report Upload
+
+Allow administrators to upload regular AI employee activity reports.
+
+Supported file formats:
+
+CSV.
+
+XLSX.
+
+PDF.
+
+DOCX.
+
+JSON.
+
+TXT.
+
+The system should extract:
+
+Task name.
+
+Task category.
+
+Assigned AI employee.
+
+Model provider.
+
+Model name.
+
+Input tokens.
+
+Output tokens.
+
+Cached tokens where applicable.
+
+API cost.
+
+Execution duration.
+
+Number of retries.
+
+Success or failure status.
+
+Quality rating where available.
+
+Human correction or rejection rate.
+
+Task completion history.
+
+If information is missing, mark it as unavailable rather than inventing values.
+
+3.2 AI Model Comparison Engine
+
+Compare available models using:
+
+Input token pricing.
+
+Output token pricing.
+
+Cached token pricing.
+
+Context window.
+
+Reasoning capabilities.
+
+Tool-calling support.
+
+Structured output support.
+
+Latency.
+
+Reliability.
+
+Task success rate.
+
+Quality ratings.
+
+Rate limits.
+
+API availability.
+
+The platform should compare providers such as OpenAI, Google Gemini, Anthropic, DeepSeek, Qwen, and other configured providers.
+
+Retrieve current pricing from official provider documentation or maintained pricing integrations whenever possible.
+
+Do not assume old pricing is still valid.
+
+3.3 Task-Specific Model Recommendations
+
+Recommend models according to task type.
+
+Examples:
+
+Task Type
+
+Evaluation Priority
+
+Simple email drafting
+
+Low cost and speed
+
+Customer support
+
+Cost, reliability, and response quality
+
+SEO research
+
+Research quality and structured output
+
+Financial analysis
+
+Accuracy, reasoning, and validation
+
+Complex business planning
+
+Reasoning and long-context performance
+
+Document extraction
+
+Accuracy and cost
+
+Classification
+
+Low cost and consistency
+
+Coding tasks
+
+Code quality and tool support
+
+Multilingual communication
+
+Language quality and cost
+
+Generate recommendations such as:
+
+Cheapest suitable model.
+
+Best overall model.
+
+Best quality-to-cost model.
+
+Best model for each AI employee.
+
+Recommended backup model.
+
+Models that should be discontinued.
+
+Potential monthly savings.
+
+3.4 Real Usage-Based Cost Estimation
+
+Calculate:
+
+Daily AI expenditure.
+
+Weekly AI expenditure.
+
+Monthly AI expenditure.
+
+Cost per employee.
+
+Cost per task.
+
+Cost per company.
+
+Cost per successful task.
+
+Cost per customer interaction.
+
+Cost per completed workflow.
+
+Show estimated savings when switching models.
+
+Use actual token usage and provider billing data wherever available.
+
+Do not treat estimated token costs as confirmed invoices.
+
+3.5 Model Recommendation Approval
+
+The AI model analyzer can recommend a model change, but it must not automatically replace the production model.
+
+Submit model changes for administrator approval.
+
+After approval:
+
+Validate provider connectivity.
+
+Validate API credentials.
+
+Run test tasks.
+
+Compare results against the previous model.
+
+Activate the new model.
+
+Monitor performance.
+
+Allow rollback.
+
+MODULE 04 — QUBRIX TELEGRAM TP/SL REPORTING SYSTEM
+
+Integrate Qubrix trading signal and performance reporting with the company's Telegram bot.
+
+This module should report verified trading signal outcomes and performance statistics.
+
+4.1 Telegram Reporting
+
+Create a Telegram reporting configuration panel inside the administrator dashboard.
+
+Allow administrators to:
+
+Connect Telegram bot credentials securely.
+
+Configure the reporting group or channel.
+
+Enable or disable reporting.
+
+Select which events should be reported.
+
+Set reporting frequency.
+
+Configure report formatting.
+
+Test Telegram connectivity.
+
+4.2 TP and SL Notifications
+
+When a tracked signal reaches a verified target or stop-loss condition, the system should generate a report.
+
+Supported events:
+
+TP1 Hit.
+
+TP2 Hit.
+
+TP3 Hit.
+
+Additional configured TP levels.
+
+SL Hit.
+
+Signal Expired.
+
+Signal Cancelled.
+
+Signal Closed.
+
+Signal Still Active.
+
+Each report should contain:
+
+Asset ticker.
+
+Signal ID.
+
+Signal direction.
+
+Entry price.
+
+Target price or stop-loss price.
+
+Actual verified execution or market price.
+
+Achieved percentage.
+
+Event type.
+
+Timestamp.
+
+Data source.
+
+Signal status.
+
+Example Telegram notification:
+
+QUBRIX — TP1 HIT
+
+Asset: BTCUSDT
+Signal ID: QX-2026-001
+Entry: $90,000
+TP1: $92,000
+Price at verification: $92,000
+Price movement: +2.22%
+Status: TP1 HIT
+
+Use actual signal data. The example is illustrative only.
+
+4.3 Performance Calculation Engine
+
+Calculate performance based on the actual signal records.
+
+Display:
+
+Total signals.
+
+Total TP hits.
+
+Total SL hits.
+
+TP1 hit rate.
+
+TP2 hit rate.
+
+TP3 hit rate.
+
+SL hit rate.
+
+Active signals.
+
+Expired signals.
+
+Cancelled signals.
+
+Average positive movement.
+
+Average negative movement.
+
+Net simulated performance.
+
+Performance by asset.
+
+Performance by timeframe.
+
+Performance by signal category.
+
+Important calculation rules:
+
+Do not count one signal multiple times as separate successful trades.
+
+Distinguish target-level events from completed trades.
+
+Define how partial exits are accounted for.
+
+Avoid look-ahead bias.
+
+Use timestamped market data.
+
+Prevent duplicate TP/SL notifications.
+
+Track whether TP or SL was reached first.
+
+If market data is incomplete or ambiguous, mark the outcome as unverified.
+
+Include fees and slippage in net performance where relevant.
+
+Clearly distinguish gross price movement, simulated trading performance, and actual realized profit.
+
+4.4 Daily, Weekly, and Monthly Reports
+
+Allow Telegram reports to be generated:
+
+Daily.
+
+Weekly.
+
+Monthly.
+
+Custom date range.
+
+Example report:
+
+QUBRIX PERFORMANCE REPORT
+
+Period: Monthly
+
+Total Signals: 250
+TP1 Hits: 120
+TP2 Hits: 75
+TP3 Hits: 30
+SL Hits: 40
+Active Signals: 15
+
+TP1 Hit Rate: 48%
+SL Hit Rate: 16%
+
+Gross Simulated Performance: Calculated from the actual signal records.
+
+Net Simulated Performance: Calculated after configured costs.
+
+The values above are illustrative and must never be hardcoded.
+
+4.5 Telegram Admin Controls
+
+Add controls for:
+
+TP/SL notifications ON/OFF.
+
+Daily reports ON/OFF.
+
+Weekly reports ON/OFF.
+
+Monthly reports ON/OFF.
+
+Signal event notifications ON/OFF.
+
+Performance summary ON/OFF.
+
+Custom report schedule.
+
+Telegram destination management.
+
+Only authorized administrators can change these settings.
+
+Maintain delivery logs and retry failed notifications safely.
+
+MODULE 05 — SUBSCRIPTION PAYMENT CONFIRMATION AND SMTP INVOICES
+
+Upgrade the subscription payment confirmation system.
+
+5.1 Admin Payment Confirmation
+
+When a customer purchases a subscription:
+
+Create a subscription order.
+
+Record customer details.
+
+Record selected plan.
+
+Record payment amount.
+
+Record payment method.
+
+Generate an invoice or payment reference.
+
+Set status to Pending Payment Verification.
+
+The administrator should be able to:
+
+View pending subscriptions.
+
+Verify payment.
+
+Reject payment.
+
+Request additional payment information.
+
+Confirm subscription.
+
+Activate or revoke access.
+
+5.2 Automatic Invoice Email
+
+After the administrator confirms that payment has been received, the system must automatically send a confirmation email through the configured SMTP server.
+
+Email contents:
+
+Customer name.
+
+Subscription plan.
+
+Invoice number.
+
+Payment amount.
+
+Currency.
+
+Payment method.
+
+Payment confirmation date.
+
+Subscription start date.
+
+Subscription expiry date.
+
+Transaction reference.
+
+Company information.
+
+Support contact information.
+
+Attach a professionally designed PDF invoice.
+
+Example subject:
+
+Payment Received — Your Qubrix Subscription Is Active
+
+Do not send a payment-received invoice before an authorized administrator confirms receipt.
+
+5.3 Email Delivery Management
+
+Include:
+
+SMTP configuration.
+
+Email template editor.
+
+Email delivery logs.
+
+Failed delivery tracking.
+
+Retry functionality.
+
+Invoice download.
+
+Resend invoice.
+
+Customer email history.
+
+Prevent duplicate invoices and duplicate subscription activations.
+
+MODULE 06 — ACCESS CONTROL, AFFILIATE AND REFERRAL MANAGEMENT
+
+Implement a strict permission system for all company employees, affiliates, and members.
+
+6.1 Restricted Qubrix Access
+
+By default, employees, affiliates, referral partners, and ordinary members must not receive access to:
+
+Crypto intelligence.
+
+Alpha intelligence.
+
+Stock intelligence.
+
+Premium market analysis.
+
+AI trading terminal.
+
+Restricted subscription features.
+
+Only the administrator can grant access.
+
+The administrator should be able to grant or revoke permissions for:
+
+Individual employees.
+
+Individual affiliates.
+
+Specific members.
+
+Specific subscription plans.
+
+Specific departments.
+
+6.2 Individual Permission Controls
+
+Create a permission management panel.
+
+Example permissions:
+
+Permission
+
+Default
+
+View Crypto Intelligence
+
+OFF
+
+View Alpha Intelligence
+
+OFF
+
+View Stock Intelligence
+
+OFF
+
+Access AI Terminal
+
+OFF
+
+View Premium Reports
+
+OFF
+
+View Referral Dashboard
+
+ON
+
+Generate Referral Link
+
+ON
+
+View Referral Earnings
+
+ON
+
+Request Affiliate Payout
+
+ON
+
+Permissions must be checked on the backend for every protected API and action, not just hidden in the frontend.
+
+6.3 AI Terminal Approval
+
+The AI terminal must remain disabled for users who have not received administrator approval or the appropriate subscription entitlement.
+
+Administrators can:
+
+Enable or disable AI Terminal access.
+
+Grant temporary access.
+
+Set access expiry dates.
+
+Revoke access.
+
+Grant access to selected users.
+
+Configure access by subscription plan.
+
+6.4 Referral System Available to All Members
+
+The referral system should remain available to all eligible registered members, even if they do not have access to premium Qubrix features.
+
+Every member can:
+
+Generate a unique referral link.
+
+Share the referral link.
+
+Track clicks.
+
+Track registrations.
+
+Track conversions.
+
+View commissions.
+
+View pending earnings.
+
+View approved earnings.
+
+View paid earnings.
+
+Request payouts.
+
+6.5 Admin Referral Configuration
+
+The administrator must have full control over the referral system.
+
+Configurable options:
+
+Referral commission percentage.
+
+Fixed referral commission.
+
+Commission per subscription plan.
+
+First-payment commission.
+
+Recurring commission.
+
+Referral eligibility.
+
+Referral attribution period.
+
+Minimum payout threshold.
+
+Referral activation/deactivation.
+
+Free subscription days.
+
+Promotional subscription days.
+
+Referral reward limits.
+
+Campaign-specific rewards.
+
+Commission approval requirements.
+
+The administrator should be able to change all referral settings without modifying source code.
+
+6.6 Free Subscription Rewards
+
+Allow the administrator to configure free subscription rewards.
+
+Examples:
+
+Refer one successful customer and receive 3 free days.
+
+Refer three successful customers and receive 15 free days.
+
+Refer five successful customers and receive one free month.
+
+These are examples only. All reward amounts and conditions must be configurable.
+
+Prevent referral abuse through:
+
+Duplicate account detection.
+
+Self-referral prevention.
+
+Payment verification.
+
+Suspicious conversion monitoring.
+
+Referral attribution validation.
+
+MODULE 07 — AFFILIATE EARNINGS, SUBSCRIPTION ADJUSTMENT AND PAYOUT APPROVAL
+
+Create an Affiliate Financial Wallet.
+
+7.1 Affiliate Earnings Dashboard
+
+Every affiliate should have a dashboard containing:
+
+Total referrals.
+
+Successful referrals.
+
+Total sales.
+
+Total commission earned.
+
+Pending commission.
+
+Approved commission.
+
+Available balance.
+
+Already paid commission.
+
+Subscription reward balance.
+
+Transaction history.
+
+7.2 Using Affiliate Earnings to Purchase Subscriptions
+
+Allow affiliates to use their approved referral earnings to purchase a subscription or adjust their existing subscription bill.
+
+Example:
+
+An affiliate has BDT 1,000 in approved earnings.
+
+They purchase a BDT 700 subscription.
+
+The system should allow them to:
+
+Pay BDT 700 using the approved affiliate balance.
+
+Pay the remaining amount using another payment method if applicable.
+
+Retain the remaining balance.
+
+If the available balance is insufficient, show the remaining payable amount.
+
+7.3 Financial Transaction Rules
+
+Implement a secure ledger system.
+
+Every transaction must contain:
+
+Unique transaction ID.
+
+User ID.
+
+Transaction type.
+
+Amount.
+
+Currency.
+
+Reference.
+
+Transaction status.
+
+Creation timestamp.
+
+Approval timestamp.
+
+Approving administrator.
+
+Use atomic database transactions to prevent double spending and negative balances.
+
+Never allow affiliates to withdraw pending commissions.
+
+7.4 Mandatory Admin Approval for Payouts
+
+Every affiliate payout request must require administrator approval.
+
+Workflow:
+
+Affiliate requests payout.
+
+System checks available approved balance.
+
+System creates a pending payout request.
+
+Administrator receives a notification.
+
+Administrator reviews the request.
+
+Administrator approves or rejects it.
+
+If approved, the payout is processed through the configured payment process.
+
+Administrator or authorized finance staff confirms payment.
+
+Ledger is updated.
+
+Affiliate receives a notification.
+
+Payout statuses:
+
+Pending.
+
+Under Review.
+
+Approved.
+
+Rejected.
+
+Processing.
+
+Paid.
+
+Failed.
+
+Do not deduct funds permanently before the appropriate payout transaction is confirmed. Use reserved balances or an equivalent ledger-safe mechanism to prevent concurrent withdrawals.
+
+MODULE 08 — COMPLETE COMPANY MONTHLY REPORTING CENTER
+
+Create a centralized Company Performance and Financial Reporting module.
+
+This should provide a complete overview of the company's financial, operational, employee, subscription, and AI usage activities.
+
+8.1 Company Financial Report
+
+Include:
+
+Total subscription revenue.
+
+New subscription revenue.
+
+Recurring subscription revenue.
+
+Affiliate commissions.
+
+Affiliate payouts.
+
+Refunds.
+
+Discounts.
+
+Promotional rewards.
+
+Operating expenses.
+
+API expenses.
+
+AI model expenses.
+
+Marketing expenses.
+
+Other recorded expenses.
+
+Gross revenue.
+
+Net operating result.
+
+Clearly distinguish revenue, cash received, outstanding payments, liabilities, and expenses.
+
+Do not classify unconfirmed payments as received revenue.
+
+8.2 Subscription Report
+
+Display:
+
+Total subscribers.
+
+Active subscribers.
+
+New subscribers.
+
+Expired subscriptions.
+
+Cancelled subscriptions.
+
+Pending payments.
+
+Successful payments.
+
+Failed payments.
+
+Subscription revenue by plan.
+
+Subscription renewals.
+
+Churn rate.
+
+Average revenue per subscriber.
+
+8.3 Employee Performance Report
+
+Display:
+
+Total employees.
+
+Active employees.
+
+Employee attendance where integrated.
+
+Assigned tasks.
+
+Completed tasks.
+
+Pending tasks.
+
+Overdue tasks.
+
+Rejected tasks.
+
+Average task completion time.
+
+Employee productivity.
+
+Department performance.
+
+AI employee performance.
+
+Allow managers to generate individual employee reports.
+
+8.4 AI Model Usage Report
+
+Display:
+
+Total AI requests.
+
+Total input tokens.
+
+Total output tokens.
+
+Cached token usage.
+
+Total AI API cost.
+
+Cost by provider.
+
+Cost by model.
+
+Cost by AI employee.
+
+Cost by company.
+
+Cost by task category.
+
+Failed requests.
+
+Retry costs.
+
+Average latency.
+
+Model performance comparisons.
+
+8.5 Affiliate Report
+
+Display:
+
+Total affiliates.
+
+New affiliates.
+
+Referral registrations.
+
+Successful conversions.
+
+Referral sales.
+
+Commission generated.
+
+Pending commissions.
+
+Approved commissions.
+
+Payout requests.
+
+Paid commissions.
+
+Outstanding affiliate liabilities.
+
+8.6 SEO Report
+
+Display:
+
+Websites monitored.
+
+SEO audits completed.
+
+Keywords monitored.
+
+Ranking changes.
+
+Technical issues identified.
+
+SEO tasks completed.
+
+API costs.
+
+SEO employee performance.
+
+8.7 Telegram and Qubrix Performance Report
+
+Include:
+
+Total signals.
+
+TP hit statistics.
+
+SL hit statistics.
+
+Active signals.
+
+Performance by timeframe.
+
+Performance by asset.
+
+Telegram report delivery statistics.
+
+Clearly label simulated trading performance separately from actual company revenue.
+
+8.8 Report Export
+
+Allow authorized administrators to export:
+
+PDF.
+
+XLSX.
+
+CSV.
+
+Provide:
+
+Daily reports.
+
+Weekly reports.
+
+Monthly reports.
+
+Annual reports.
+
+Custom date-range reports.
+
+Reports should include charts, tables, totals, explanatory notes, and report-generation timestamps.
+
+Support automated monthly report generation and secure delivery to authorized company executives.
+
+MODULE 09 — CUSTOMIZABLE SIDEBAR AND MENU BAR SYSTEM
+
+Create a customizable navigation system.
+
+Users should be able to personalize their sidebar or menu bar without changing their actual access permissions.
+
+9.1 User Menu Customization
+
+Allow users to:
+
+Reorder menu items.
+
+Hide menu items from their personal sidebar.
+
+Pin favorite modules.
+
+Create custom menu groups where permitted.
+
+Collapse and expand groups.
+
+Restore default navigation.
+
+Choose compact or expanded sidebar layouts.
+
+9.2 Role-Based Menu Visibility
+
+The menu should automatically respect:
+
+User role.
+
+Company assignment.
+
+Department.
+
+Subscription plan.
+
+Individual permissions.
+
+Administrator configuration.
+
+A hidden menu item must not be treated as an access-control mechanism. The backend must independently validate permissions.
+
+9.3 Admin Navigation Management
+
+Administrators should be able to:
+
+Enable or disable modules globally.
+
+Configure menu labels.
+
+Configure menu icons.
+
+Configure menu order defaults.
+
+Set menu visibility by role.
+
+Set menu visibility by company.
+
+Set menu visibility by subscription.
+
+Restore default menu settings.
+
+Preserve each user's personal preferences when appropriate, even if an administrator updates the default layout.
+
+MODULE 10 — CENTRAL ADMIN TASK AND APPROVAL MANAGEMENT CENTER
+
+Create a centralized Admin Task Center.
+
+This should become the primary place where administrators manage all pending actions, approvals, employee requests, financial operations, and system notifications.
+
+10.1 Admin Task Dashboard
+
+Display summary cards:
+
+Total Pending Tasks.
+
+Tasks Awaiting Approval.
+
+AI Employee Requests.
+
+Employee Requests.
+
+Pending Subscription Confirmations.
+
+Pending Affiliate Payouts.
+
+Pending Refund Requests.
+
+Pending Model Changes.
+
+Pending SEO Changes.
+
+System Alerts.
+
+Overdue Tasks.
+
+10.2 Unified Task Inbox
+
+All modules should submit relevant tasks and approval requests into this central task inbox.
+
+Examples:
+
+AI Workforce
+
+AI task approval.
+
+AI plan modification.
+
+AI budget approval.
+
+AI model change request.
+
+Subscriptions
+
+Payment verification.
+
+Subscription activation.
+
+Refund request.
+
+Subscription adjustment.
+
+Affiliate System
+
+Payout request.
+
+Commission dispute.
+
+Affiliate account review.
+
+SEO Automation
+
+Website modification approval.
+
+Content publishing approval.
+
+SEO campaign approval.
+
+Qubrix
+
+Telegram reporting configuration changes.
+
+Restricted access requests.
+
+AI Terminal access requests.
+
+Employees
+
+Leave requests.
+
+Task completion reviews.
+
+Resource requests.
+
+Other administrative requests.
+
+10.3 Task Management Features
+
+Each task should have:
+
+Task ID.
+
+Task title.
+
+Task category.
+
+Requesting user.
+
+Assigned department.
+
+Assigned employee.
+
+Priority.
+
+Deadline.
+
+Creation date.
+
+Current status.
+
+Required approval level.
+
+Related company.
+
+Related module.
+
+Task description.
+
+Attachments.
+
+Activity history.
+
+Available actions:
+
+Approve.
+
+Reject.
+
+Assign.
+
+Reassign.
+
+Request Changes.
+
+Mark In Progress.
+
+Mark Completed.
+
+Escalate.
+
+Archive.
+
+10.4 Filters and Search
+
+Allow administrators to filter tasks by:
+
+Status.
+
+Priority.
+
+Company.
+
+Department.
+
+Requesting user.
+
+Assigned employee.
+
+AI employee.
+
+Task category.
+
+Date.
+
+Approval level.
+
+Provide global task search.
+
+10.5 Real-Time Notifications
+
+Notify administrators when:
+
+A new task is submitted.
+
+An AI employee requests approval.
+
+A subscription payment awaits verification.
+
+An affiliate requests a payout.
+
+A task becomes overdue.
+
+An employee requests approval.
+
+A critical system error occurs.
+
+Support in-app notifications, email, and optional Telegram notifications.
+
+MODULE 11 — GLOBAL SECURITY, DATABASE AND SYSTEM ARCHITECTURE
+
+All new features must follow production-grade security and architecture standards.
+
+11.1 Role-Based Access Control
+
+Implement clear permission separation between:
+
+Super Administrator.
+
+Company Administrator.
+
+CEO.
+
+Department Manager.
+
+Employee.
+
+AI Employee.
+
+Affiliate.
+
+Customer.
+
+Subscriber.
+
+Support configurable permissions rather than relying entirely on fixed role names.
+
+11.2 Multi-Company Data Isolation
+
+Every relevant record must be associated with the correct company.
+
+Ensure that:
+
+One company cannot access another company's private data.
+
+AI employees cannot access unrelated company records.
+
+Employees can only access authorized departments.
+
+Affiliates can only access their own financial records.
+
+Customers can only access their own subscriptions and invoices.
+
+Administrators can only manage the companies within their assigned authority.
+
+11.3 Approval Audit Logs
+
+Record:
+
+Who requested an action.
+
+Who approved or rejected it.
+
+What was approved.
+
+Original proposed plan.
+
+Revised plan.
+
+Approval timestamp.
+
+Execution timestamp.
+
+Execution result.
+
+Related API calls.
+
+Cost incurred.
+
+Audit logs should be tamper-resistant and available to authorized administrators.
+
+11.4 API Security
+
+Implement:
+
+Secure API authentication.
+
+Server-side API key storage.
+
+Rate limiting.
+
+Input validation.
+
+Request authorization.
+
+Webhook signature verification.
+
+Protection against replay attacks.
+
+Secure file uploads.
+
+SSRF protection for URL-based integrations.
+
+Error handling.
+
+Request logging with secret redaction.
+
+11.5 Financial Security
+
+Implement:
+
+Immutable financial ledger entries.
+
+Atomic balance updates.
+
+Idempotency keys.
+
+Duplicate payment prevention.
+
+Transaction reconciliation.
+
+Payout approval.
+
+Refund tracking.
+
+Currency-aware calculations.
+
+Clear financial audit history.
+
+11.6 Database Architecture
+
+Inspect the existing database before adding new tables.
+
+Create or extend appropriate database structures for:
+
+SEO integrations.
+
+SEO projects.
+
+SEO audits.
+
+SEO keywords.
+
+SEO automation tasks.
+
+AI employee profiles.
+
+AI employee conversations.
+
+AI employee messages.
+
+AI employee tasks.
+
+AI execution plans.
+
+Approval requests.
+
+Approval history.
+
+AI model configurations.
+
+AI usage records.
+
+Model pricing history.
+
+Model evaluation results.
+
+Telegram configurations.
+
+Telegram notification logs.
+
+Trading signal events.
+
+Subscription orders.
+
+Invoices.
+
+Email delivery logs.
+
+Affiliate profiles.
+
+Referral links.
+
+Referral conversions.
+
+Affiliate commissions.
+
+Affiliate wallet ledger.
+
+Payout requests.
+
+Company reports.
+
+User navigation preferences.
+
+Admin task inbox.
+
+System audit logs.
+
+Use appropriate indexes, unique constraints, foreign keys, timestamps, and company-scoped queries.
+
+Do not create duplicate tables if equivalent structures already exist.
+
+MODULE 12 — USER EXPERIENCE AND DESIGN REQUIREMENTS
+
+Maintain the existing application's design language.
+
+The new modules must feel like part of one unified enterprise platform.
+
+Design requirements:
+
+Modern SaaS dashboard.
+
+Professional enterprise UI.
+
+Responsive desktop and mobile layouts.
+
+Clean typography.
+
+Consistent spacing.
+
+Consistent colors.
+
+Meaningful status indicators.
+
+Clear approval interfaces.
+
+Interactive charts.
+
+Searchable data tables.
+
+Filterable reports.
+
+Useful empty states.
+
+Loading states.
+
+Error states.
+
+Confirmation dialogs.
+
+Accessible form controls.
+
+Important interfaces to design:
+
+AI SEO Automation Center.
+
+AI Employee Management.
+
+AI Employee Messaging Center.
+
+AI Approval Center.
+
+AI Model Cost Analyzer.
+
+Telegram Performance Center.
+
+Subscription Invoice Management.
+
+Affiliate Dashboard.
+
+Affiliate Financial Wallet.
+
+Company Reporting Center.
+
+Sidebar Customization.
+
+Central Admin Task Inbox.
+
+Do not overload the interface with unnecessary cards. Prioritize clear information hierarchy and practical workflows.
+
+MODULE 13 — IMPLEMENTATION AND TESTING PLAN
+
+Do not attempt a risky one-shot rewrite.
+
+Implement the upgrade in phases.
+
+Phase 1 — Architecture Audit
+
+Inspect the complete existing codebase.
+
+Map existing modules.
+
+Identify reusable services.
+
+Inspect authentication and permissions.
+
+Inspect database schema.
+
+Identify existing integrations.
+
+Prepare an implementation plan.
+
+Identify migration risks.
+
+Deliver an architecture report before making major structural changes.
+
+Phase 2 — Core Admin and Approval Infrastructure
+
+Implement:
+
+Unified task inbox.
+
+Approval workflow.
+
+Approval audit logs.
+
+Offline email notification fallback.
+
+Permission management.
+
+Real-time notifications.
+
+This infrastructure should be reusable by all other modules.
+
+Phase 3 — AI Workforce Upgrade
+
+Implement:
+
+Advanced AI employee profiles.
+
+Messaging system.
+
+Task assignment.
+
+Execution plans.
+
+Approval-gated tool execution.
+
+Task history.
+
+AI performance monitoring.
+
+Phase 4 — AI Model Cost Analyzer
+
+Implement:
+
+Usage report uploads.
+
+Token and cost extraction.
+
+Model pricing management.
+
+Model comparisons.
+
+Model recommendations.
+
+Controlled model switching.
+
+Phase 5 — SEO Automation
+
+Implement:
+
+SEO API management.
+
+SEO tools.
+
+Audit workflows.
+
+SEO reports.
+
+Approval-gated external changes.
+
+Phase 6 — Qubrix Telegram Reporting
+
+Implement:
+
+Telegram integration.
+
+TP/SL event detection.
+
+Performance calculations.
+
+Daily, weekly, and monthly reports.
+
+Administrator controls.
+
+Phase 7 — Subscription and Affiliate Finance
+
+Implement:
+
+Subscription confirmation.
+
+SMTP invoice generation.
+
+Affiliate referral management.
+
+Affiliate earnings.
+
+Subscription balance adjustment.
+
+Admin-approved payouts.
+
+Phase 8 — Reporting and Navigation
+
+Implement:
+
+Company-wide reporting.
+
+Financial analytics.
+
+Employee reports.
+
+AI usage reports.
+
+Customizable navigation.
+
+Phase 9 — Security and Production Validation
+
+Test all modules together.
+
+Required tests:
+
+AI Workforce
+
+AI cannot execute a protected task without approval.
+
+Rejected tasks never execute.
+
+Modified plans require renewed approval.
+
+Unauthorized users cannot approve tasks.
+
+Offline notifications are sent correctly.
+
+AI Cost Analyzer
+
+Token usage is calculated correctly.
+
+Model pricing is versioned.
+
+Recommendations use actual task data.
+
+Estimated savings are not represented as guaranteed savings.
+
+SEO
+
+API keys are protected.
+
+API failures are handled.
+
+External changes require approval.
+
+Unauthorized integrations cannot be accessed.
+
+Telegram
+
+TP/SL events are not duplicated.
+
+Signal statistics use verified records.
+
+Daily, weekly, and monthly calculations are correct.
+
+Telegram OFF controls actually stop delivery.
+
+Subscriptions
+
+Invoice is sent only after payment confirmation.
+
+Duplicate payment confirmations do not generate duplicate invoices.
+
+Subscription access is correctly activated.
+
+Affiliate
+
+Self-referrals are prevented.
+
+Pending commissions cannot be spent.
+
+Payouts require approval.
+
+Double spending is prevented.
+
+Subscription adjustments use atomic ledger transactions.
+
+Admin
+
+All pending approvals appear in the task inbox.
+
+Task status updates are reflected correctly.
+
+Permissions are enforced server-side.
+
+Audit logs are generated.
+
+Navigation
+
+User customization works.
+
+Hidden menu items cannot bypass access restrictions.
+
+Administrator defaults do not unintentionally erase user preferences.
+
+FINAL DEVELOPMENT INSTRUCTIONS
+
+First inspect the existing application and provide a concise architecture assessment.
+
+Identify which existing services and modules can be reused.
+
+Create a phased implementation plan.
+
+Implement the new features without breaking existing functionality.
+
+Use reusable components and services.
+
+Use proper database migrations.
+
+Maintain strict multi-company isolation.
+
+Ensure every AI employee follows the approval workflow.
+
+Ensure financial operations are ledger-based and auditable.
+
+Ensure API credentials remain secure.
+
+Ensure all administrator settings work in the backend, not just the UI.
+
+Do not use fake data in production workflows.
+
+Do not claim a feature is complete unless it is actually implemented and tested.
+
+Do not use placeholder buttons for critical actions.
+
+Do not hardcode API pricing, commissions, free days, or reporting values.
+
+Maintain backward compatibility wherever possible.
+
+Provide meaningful loading, error, and success states.
+
+Document all environment variables and external API requirements.
+
+Provide test results for every implementation phase.
+
+Provide a final deployment and configuration guide.
+
+Final Expected Outcome
+
+The upgraded AI Workforce HQ should operate as a centralized company operating platform where:
+
+AI employees communicate with the CEO and authorized employees.
+
+AI employees prepare plans and obtain approval before protected execution.
+
+Offline approval requests are delivered through SMTP.
+
+AI model usage is analyzed to identify the cheapest suitable models.
+
+SEO activities can be automated through configured APIs.
+
+Qubrix TP/SL performance can be reported through Telegram.
+
+Subscription payments trigger invoices only after administrator confirmation.
+
+Employees and affiliates receive premium Qubrix access only when authorized.
+
+All members can participate in the configurable referral system.
+
+Affiliates can use approved earnings toward subscriptions.
+
+Affiliate payouts require administrator approval.
+
+The company can generate complete monthly financial and operational reports.
+
+Users can customize their navigation menu.
+
+Administrators can manage every pending task and approval from one centralized dashboard.
+
+The central principle of this system is: AI can analyze, recommend, prepare, and request. Authorized humans retain control over sensitive decisions, financial actions, external communications, and protected operations.

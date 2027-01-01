@@ -1,0 +1,1023 @@
+# MASTER CODING PROMPT — QUBRIX SMART WALLET INTELLIGENCE
+## Profitable Wallet Hunter, Wallet Tracing, Intelligence Profiles & Notification Center
+
+**Product:** Qubrix  
+**Company:** Zorted Labs  
+**Workspace:** Smart Wallet Intelligence  
+**Development scope:** Integrate into the existing production application  
+**Implementation approach:** Extend existing architecture, database and UI. Do not rebuild the application or duplicate existing features.
+
+---
+
+# 1. PROJECT OBJECTIVE
+
+Upgrade the existing **Smart Wallet Intelligence** workspace into a comprehensive on-chain wallet research and monitoring platform.
+
+The system must discover, analyze, classify, rank, track and report blockchain wallet addresses that repeatedly purchase tokens before significant price increases.
+
+The primary objective is to identify potentially successful early buyers through historical blockchain transaction analysis, evaluate their trading behaviour across multiple tokens, and continuously monitor their future public on-chain activity.
+
+The system must support:
+
+1. Historical profitable wallet discovery.
+2. Early buyer identification.
+3. Multi-token repeat buyer detection.
+4. Whale and smart money wallet classification.
+5. Historical transaction analysis.
+6. Wallet profitability and PnL estimation.
+7. Wallet relationship and transaction graph analysis.
+8. Live wallet purchase and selling alerts.
+9. Individual wallet profiles with complete available histories.
+10. Discord, Telegram and email notifications.
+11. PDF, XLSX, DOCX, CSV and JSON reports.
+12. Daily, weekly and monthly wallet performance monitoring.
+
+**Important:** This is a read-only blockchain intelligence system. Never request, store or access private keys, seed phrases, exchange passwords or private account credentials.
+
+---
+
+# 2. MENU STRUCTURE
+
+Integrate the following structure under the existing Smart Wallet Intelligence navigation menu.
+
+## Main menu: Smart Wallet Intelligence
+
+### Existing modules
+1. Early Buyer Discovery
+2. Whale Wallet Tracker
+3. Smart Money Radar
+4. Transaction Monitor
+5. Wallet Performance Lab
+6. Exchange Gainers → DEX
+
+### New modules to implement
+
+7. Profitable Wallet Hunter
+8. Individual Wallet Intelligence Profile
+9. Wallet Relationship Graph
+10. Live Smart Money Monitor
+11. Wallet Notification Center
+12. Wallet Research & Report Center
+
+Reuse existing functionality wherever possible. Avoid duplicate wallet databases, duplicate transaction ingestion and duplicate background workers.
+
+---
+
+# 3. MODULE 01 — PROFITABLE WALLET HUNTER
+
+This is the flagship new discovery engine.
+
+## 3.1 Discovery objective
+
+Find blockchain addresses that repeatedly purchased tokens before those tokens experienced significant price increases.
+
+Do not restrict the system to wallets holding the largest amounts.
+
+A wallet with relatively small purchases but consistently strong early-entry performance may be more valuable than a large wallet with inconsistent results.
+
+## 3.2 Discovery process
+
+Implement the following automated workflow:
+
+1. Retrieve historical top-gaining assets from Binance and Bybit.
+2. Validate that each asset has an active Binance and/or Bybit spot market.
+3. Retrieve the CoinMarketCap asset ID and metadata.
+4. Resolve the correct blockchain network and contract address.
+5. Discover corresponding DEX pools using supported providers.
+6. Retrieve historical on-chain swaps from a suitable blockchain indexer.
+7. Identify actual token buyers using swap transaction evidence.
+8. Calculate estimated acquisition price and token quantity.
+9. Identify purchases that occurred before significant price increases.
+10. Analyze subsequent selling, transfers and remaining balances.
+11. Repeat the investigation across multiple historical tokens.
+12. Find wallet addresses appearing across multiple successful early-entry events.
+13. Calculate wallet profitability and consistency metrics.
+14. Assign a Wallet Intelligence Score.
+15. Save qualifying wallet addresses permanently.
+16. Add selected wallets to continuous monitoring.
+
+## 3.3 Historical discovery periods
+
+Support:
+
+- 1 day
+- 3 days
+- 7 days
+- 15 days
+- 30 days
+- 90 days
+- Custom date range
+
+Provide date and time selection, exchange filtering, blockchain filtering and minimum performance thresholds.
+
+## 3.4 Early buyer criteria
+
+Allow administrators to configure:
+
+- Minimum price increase after entry.
+- Minimum entry-to-peak return.
+- Minimum holding duration.
+- Minimum transaction value.
+- Minimum number of successful token entries.
+- Minimum number of different tokens traded.
+- Minimum historical transaction coverage.
+- Maximum tolerated drawdown.
+- Minimum liquidity and volume.
+
+Do not automatically classify every buyer before a price increase as a successful trader.
+
+A wallet must be evaluated using subsequent price performance, actual selling evidence where available, realized PnL and repeated historical behaviour.
+
+## 3.5 Multi-token repeat buyer detection
+
+Create a system that searches for wallets appearing in multiple successful token histories.
+
+Example:
+
+| Wallet | Tokens investigated | Profitable entries | Status |
+|---|---:|---:|---|
+| Wallet A | 25 | 19 | High priority |
+| Wallet B | 18 | 13 | High interest |
+| Wallet C | 10 | 4 | Monitoring |
+
+These are illustrative examples.
+
+Display:
+
+- Total tokens purchased.
+- Number of profitable positions.
+- Number of losing positions.
+- Estimated realized PnL.
+- Estimated unrealized PnL.
+- Early entry rate.
+- Average holding duration.
+- Median return.
+- Maximum drawdown.
+- Number of independent tokens investigated.
+- Historical evidence coverage.
+
+---
+
+# 4. MODULE 02 — WALLET INTELLIGENCE SCORING
+
+Implement a transparent wallet-ranking system.
+
+## Initial proposed scoring model
+
+| Metric | Weight |
+|---|---:|
+| Repeated profitable early entries | 25% |
+| Early entry timing | 20% |
+| Realized profitability | 20% |
+| Risk-adjusted returns | 15% |
+| Consistency across tokens | 10% |
+| Transaction transparency and data quality | 10% |
+| Total | 100% |
+
+All scoring parameters must be configurable by administrators.
+
+## Wallet classifications
+
+- Whale Wallet
+- Smart Money Wallet
+- Early Buyer Wallet
+- Profitable Trader Wallet
+- High-Activity Wallet
+- Dormant Wallet
+- Newly Discovered Wallet
+- High-Risk Wallet
+- Insufficient Evidence Wallet
+
+## Required safeguards
+
+- Do not award high scores based on only one or two transactions.
+- Display the number of evaluated trades and tokens.
+- Account for missing historical transaction data.
+- Penalize suspicious activity and inconsistent performance.
+- Distinguish realized from unrealized PnL.
+- Display a confidence level separately from the intelligence score.
+- Do not treat transaction-linked wallets as confirmed common ownership.
+
+---
+
+# 5. MODULE 03 — INDIVIDUAL WALLET INTELLIGENCE PROFILE
+
+Every saved wallet must have its own detailed profile page or modal.
+
+The wallet profile should be a complete research record for that public blockchain address.
+
+## 5.1 Profile header
+
+Display:
+
+- Wallet address.
+- Copy address button.
+- Blockchain/network.
+- First observed transaction.
+- Last observed activity.
+- Wallet age.
+- Current classification.
+- Intelligence Score (0–100).
+- Evidence confidence.
+- Monitoring status.
+- Number of transactions.
+- Total tokens discovered.
+- Number of profitable positions.
+- Number of losing positions.
+- Estimated portfolio value where data permits.
+- Historical performance summary.
+
+Provide external explorer links for the relevant network.
+
+## 5.2 Wallet overview dashboard
+
+Show:
+
+- Portfolio allocation.
+- Token holdings.
+- Estimated total portfolio value.
+- Realized PnL.
+- Unrealized PnL.
+- Win rate.
+- Average return.
+- Early Entry Rate.
+- Average holding period.
+- Historical maximum drawdown.
+- Activity frequency.
+- Whale activity score.
+
+Clearly identify incomplete balances, missing historical prices and unsupported assets.
+
+## 5.3 Complete available transaction history
+
+Create a searchable, filterable transaction history.
+
+Transaction categories:
+
+- Token purchase.
+- Token sale.
+- Token transfer received.
+- Token transfer sent.
+- Exchange deposit.
+- Exchange withdrawal.
+- Liquidity added.
+- Liquidity removed.
+- Contract interaction.
+- Token approval.
+- Swap.
+- Unknown transaction.
+
+For each transaction show:
+
+- Timestamp in UTC and local display time.
+- Transaction hash.
+- Blockchain.
+- Token name and contract.
+- Amount.
+- USD value at transaction time, if available.
+- Estimated execution price.
+- Transaction fees.
+- Transaction direction.
+- Counterparty address, where identifiable.
+- Transaction classification.
+- Data source.
+- Verification status.
+
+Filters:
+
+- Date range.
+- Token.
+- Blockchain.
+- Transaction type.
+- Minimum USD value.
+- Buy/sell direction.
+- Exchange-related activity.
+
+Provide pagination and server-side querying. Do not load thousands of transactions into the browser at once.
+
+## 5.4 Historical token position analysis
+
+For every token associated with the wallet, display:
+
+- First acquisition date.
+- Average acquisition price.
+- Total quantity acquired.
+- Total quantity sold.
+- Remaining balance.
+- Average disposal price, where calculable.
+- Realized PnL.
+- Unrealized PnL.
+- Highest price after acquisition.
+- Lowest price after acquisition.
+- Maximum favorable excursion.
+- Maximum adverse excursion.
+- Holding duration.
+- Position status.
+
+Use a consistent accounting method, such as FIFO, and allow the accounting methodology to be configured.
+
+Do not classify transfers as purchases or sales without transaction evidence.
+
+## 5.5 Wallet activity timeline
+
+Build a chronological visual timeline showing:
+
+- Purchases.
+- Sales.
+- Accumulation periods.
+- Large transfers.
+- Exchange deposits.
+- Exchange withdrawals.
+- Newly discovered tokens.
+- Important wallet alerts.
+
+Allow users to click a timeline event to open its transaction details.
+
+## 5.6 Wallet profile export
+
+Provide a dedicated **Download Wallet Intelligence Report** action.
+
+Export options:
+
+- PDF.
+- XLSX.
+- DOCX.
+- CSV.
+- JSON.
+
+The PDF should include:
+
+1. Wallet overview.
+2. Classification and intelligence score.
+3. Portfolio summary.
+4. Historical token positions.
+5. Transaction history.
+6. Profitability analysis.
+7. Early buyer history.
+8. Wallet relationships.
+9. Exchange flows.
+10. Risk indicators.
+11. Historical monitoring events.
+12. Data sources, limitations and report generation time.
+
+Allow users to choose the date range and report sections.
+
+Never claim the export contains literally every transaction on every network. Display the coverage period, indexed chains and data completeness.
+
+---
+
+# 6. MODULE 04 — WALLET RELATIONSHIP GRAPH
+
+Create an interactive graph to investigate transaction relationships between wallets.
+
+## Discoverable relationship types
+
+- Direct wallet-to-wallet transfers.
+- Shared funding source.
+- Repeated token transfers.
+- Repeated co-accumulation.
+- Similar transaction timing.
+- Common exchange deposit destinations.
+- Repeated interactions with the same contracts.
+
+## Graph visualization
+
+Each wallet should appear as a node.
+
+Use different visual styles for:
+
+- Main investigated wallet.
+- Potentially related wallet.
+- Exchange-labeled address.
+- Newly discovered wallet.
+- High-value wallet.
+- Unknown address.
+
+Edges must contain:
+
+- Relationship type.
+- Transaction count.
+- Total transferred value.
+- First observed interaction.
+- Last observed interaction.
+- Evidence confidence.
+
+Allow:
+
+- Expand related wallets.
+- Collapse graph branches.
+- Filter by date.
+- Filter by transaction value.
+- Filter by token.
+- Open wallet profiles.
+- Export graph data.
+
+**Critical:** A shared funding source or common activity does not prove common ownership. Describe relationships as transaction-linked or behaviourally associated addresses.
+
+---
+
+# 7. MODULE 05 — LIVE SMART MONEY MONITOR
+
+Continuously monitor selected wallets using supported blockchain event subscriptions and indexed transaction services.
+
+## Real-time events
+
+1. New token purchase.
+2. New token sale.
+3. Large accumulation.
+4. Partial selling.
+5. Full position disposal, when determinable.
+6. Large wallet transfer.
+7. Exchange deposit.
+8. Exchange withdrawal.
+9. New token interaction.
+10. Newly linked transaction address.
+11. Significant change in portfolio allocation.
+12. Dormant wallet becoming active.
+
+## Configurable alert thresholds
+
+- Minimum transaction USD value.
+- Minimum percentage change in token holdings.
+- Minimum purchase quantity.
+- Minimum number of wallets accumulating the same token.
+- Minimum wallet intelligence score.
+- Minimum token liquidity.
+- Minimum confluence score.
+
+Support per-wallet and global monitoring configurations.
+
+Do not call a transaction a confirmed exchange sale merely because tokens were deposited at an exchange.
+
+---
+
+# 8. MODULE 06 — INDIVIDUAL NOTIFICATION CENTER
+
+This is a major feature.
+
+Each Qubrix user should be able to configure their own notification destinations.
+
+The system must support:
+
+1. Discord webhook.
+2. Telegram bot notifications.
+3. Email notifications.
+4. Future supported notification providers.
+
+A user must be able to connect multiple destinations and select which wallets and events should be sent to each destination.
+
+## 8.1 Notification configuration interface
+
+Create a page named:
+
+**Wallet Notification Center**
+
+Interface sections:
+
+- Discord Connections.
+- Telegram Connections.
+- Email Destinations.
+- Wallet-to-Channel Assignment.
+- Notification Event Rules.
+- Delivery History.
+- Test Notification.
+- Connection Status.
+
+## 8.2 Discord integration
+
+Allow the user to:
+
+- Add a Discord webhook URL.
+- Assign a custom connection name.
+- Select the wallet or wallets to monitor.
+- Select the events to receive.
+- Configure minimum alert values.
+- Send a test notification.
+- Enable or disable the connection.
+- Delete the connection.
+
+Example notification:
+
+**QUBRIX — SMART MONEY ALERT**
+
+Wallet: `0x1234...abcd`
+
+Event: New Token Purchase
+
+Token: TOKEN/USDT
+
+Network: Ethereum
+
+Estimated Value: $12,500
+
+Wallet Intelligence Score: 86/100
+
+Historical Profile:
+- Tokens investigated: 32
+- Profitable positions: 24
+- Historical win rate: 75%
+
+Transaction: [Open Explorer]
+
+Wallet Profile: [Open Qubrix]
+
+Time: 2026-12-28 02:15 UTC
+
+*Historical metrics are estimates and do not guarantee future performance.*
+
+The notification should use a clean Discord embed format.
+
+## 8.3 Telegram integration
+
+Support a user-owned Telegram bot connection.
+
+Configuration flow:
+
+1. User creates or supplies a bot through the official Telegram BotFather workflow.
+2. User enters the bot token through the secure connection interface.
+3. User adds the bot to the intended chat or group and completes the required authorization/start interaction.
+4. Qubrix validates the destination and obtains the permitted chat identifier through the Telegram Bot API.
+5. User selects wallets and alert categories.
+6. Qubrix sends a test notification.
+7. User confirms the configuration.
+
+Support:
+
+- Individual chat destinations.
+- Group destinations.
+- Channel destinations where the bot has permission.
+- Multiple destinations per account.
+
+Do not attempt to send messages to arbitrary users or private groups without authorization.
+
+## 8.4 Email integration
+
+Support verified recipient addresses.
+
+Features:
+
+- Add multiple email destinations.
+- Verify each address.
+- Select wallet assignments.
+- Configure alert frequency.
+- Choose instant alerts or daily digests.
+- Send test emails.
+- View delivery status.
+
+Use the existing email infrastructure where available.
+
+## 8.5 Notification routing rules
+
+Example:
+
+| Wallet | Discord | Telegram | Email |
+|---|---|---|---|
+| Wallet A | Channel 1 | Group 1 | User email |
+| Wallet B | Channel 2 | Disabled | User email |
+| Wallet C | Disabled | Group 2 | Disabled |
+
+Users must be able to independently configure each wallet.
+
+## 8.6 Notification event preferences
+
+Allow independent toggles for:
+
+- New purchases.
+- Large purchases.
+- Token accumulation.
+- Selling activity.
+- Large transfers.
+- Exchange deposits.
+- Exchange withdrawals.
+- New token discoveries.
+- Intelligence score changes.
+- Daily performance reports.
+- Critical monitoring failures.
+
+Provide delivery logs, retry handling, duplicate prevention and rate limits.
+
+---
+
+# 9. MODULE 07 — WALLET RESEARCH & REPORT CENTER
+
+Create a unified research history for all tracked wallets.
+
+## Report categories
+
+- Individual wallet reports.
+- Smart money performance reports.
+- Historical early buyer reports.
+- Multi-wallet token accumulation reports.
+- Whale activity reports.
+- Exchange flow reports.
+- Wallet relationship reports.
+- Daily wallet monitoring reports.
+- Weekly wallet monitoring reports.
+- Monthly wallet monitoring reports.
+
+## Export functionality
+
+Support:
+
+- PDF.
+- XLSX.
+- DOCX.
+- CSV.
+- JSON.
+
+Reports must contain:
+
+- Report generation timestamp.
+- Date range.
+- Wallet address.
+- Supported networks.
+- Data sources.
+- Calculation methodology.
+- Historical performance.
+- Data completeness.
+- Limitations and confidence indicators.
+
+Add a report archive where users can view and download previously generated reports.
+
+---
+
+# 10. DATABASE ARCHITECTURE
+
+Inspect the existing PostgreSQL/Drizzle database first.
+
+Reuse existing tables and extend their schemas rather than creating duplicate structures.
+
+Add or adapt the following logical entities:
+
+| Table | Purpose |
+|---|---|
+| `profitable_wallet_discoveries` | Historical wallet discovery records |
+| `wallet_token_positions` | Acquisitions, disposals and remaining positions |
+| `wallet_trade_history` | Normalized swap and trade records |
+| `wallet_profitability_metrics` | Realized/unrealized PnL and performance |
+| `wallet_early_entry_history` | Early entry evidence across tokens |
+| `wallet_relationship_graph` | Wallet-to-wallet evidence and links |
+| `wallet_reputation_scores` | Intelligence score and classification history |
+| `wallet_monitoring_events` | Live wallet events |
+| `wallet_notification_connections` | User-owned notification integrations |
+| `wallet_notification_rules` | Wallet-specific notification settings |
+| `wallet_notification_deliveries` | Delivery status and retries |
+| `wallet_research_reports` | Generated report metadata |
+
+Include:
+
+- UUID primary keys.
+- Foreign keys.
+- User and tenant ownership.
+- Network identifiers.
+- Contract addresses.
+- Transaction hashes.
+- UTC timestamps.
+- Source provenance.
+- Data quality flags.
+- Appropriate indexes.
+- Unique constraints.
+- Historical record retention.
+- Audit logs.
+
+Use partitioning for high-volume transaction and event tables when justified.
+
+Do not store private credentials in plain text.
+
+Encrypt notification tokens and webhook credentials at rest, redact them in API responses and restrict access to authorized backend services.
+
+---
+
+# 11. DATA SOURCES & CONNECTORS
+
+Use the following source categories where available:
+
+## CEX market validation
+- Binance official market and exchange-information APIs.
+- Bybit official market and instrument APIs.
+
+## Asset metadata
+- CoinMarketCap.
+
+## DEX market discovery
+- DEX Screener.
+- GeckoTerminal.
+
+## Historical on-chain transactions
+Integrate appropriate chain-specific indexers and archive-capable providers.
+
+Potential supported networks:
+
+- Ethereum.
+- BNB Chain.
+- Solana.
+- Additional EVM networks as the product expands.
+
+## Additional intelligence
+- CoinMetrics for supported network and exchange metrics.
+- DefiLlama for stablecoin supply and DeFi liquidity context.
+
+**Critical data-source rule:**
+
+Do not assume that DEX Screener or GeckoTerminal alone supplies a complete 90-day historical wallet transaction database.
+
+Do not invent missing transaction history.
+
+For every data source, track:
+
+- Provider.
+- Endpoint or dataset.
+- Last successful synchronization.
+- Historical coverage.
+- Rate limits.
+- Data freshness.
+- Missing fields.
+- Error status.
+
+If data is missing, show `UNAVAILABLE`, `PARTIAL` or `INSUFFICIENT DATA`, never fabricate a zero value.
+
+---
+
+# 12. PNL & WALLET PERFORMANCE CALCULATION
+
+Implement a consistent accounting engine.
+
+Support:
+
+- FIFO cost-basis calculations.
+- Configurable transaction fees.
+- DEX swap fees.
+- Gas costs.
+- Exchange fees where available.
+- Partial sales.
+- Token transfers.
+- Liquidity operations.
+- Token migrations.
+- Missing acquisition prices.
+
+Separate:
+
+1. Realized PnL.
+2. Unrealized PnL.
+3. Estimated PnL.
+4. Unknown or unclassified movements.
+
+A wallet's transaction history must be sufficiently complete before reporting a high-confidence profitability score.
+
+Do not count the same asset movement twice.
+
+Transfers between addresses must not automatically create realized profits or losses.
+
+---
+
+# 13. SECURITY & PRIVACY
+
+Mandatory rules:
+
+- Read-only blockchain analysis.
+- No private keys.
+- No seed phrases.
+- No exchange login credentials.
+- No unauthorized account access.
+- No scraping private Telegram, Discord or email conversations.
+- No deanonymization claims.
+- No assumption that a wallet address identifies a real person.
+- No automatic ownership attribution based solely on wallet relationships.
+- User-specific notification access control.
+- Encrypted webhook and bot credentials.
+- Role-based access control.
+- Audit logs.
+- Secret redaction.
+- Rate limiting.
+- Input validation.
+- SSRF protection for webhook destinations.
+- Secure connection deletion and credential rotation.
+
+For user-provided webhook URLs, validate the destination server-side and block internal, private, loopback and cloud metadata IP ranges. Protect against DNS rebinding and redirect-based SSRF. Use strict outbound request allowlists where possible.
+
+Users must only manage their own notification connections unless they have explicitly granted administrative permission.
+
+---
+
+# 14. BACKGROUND WORKERS & AUTOMATION
+
+Implement separate scheduled and event-driven jobs.
+
+### Historical discovery jobs
+- Daily top-gainer collection.
+- Historical buyer extraction.
+- Wallet repeat-success analysis.
+- Wallet classification updates.
+
+### Live monitoring jobs
+- New swap events.
+- Wallet balance changes.
+- Large transaction detection.
+- Exchange deposit/withdrawal detection.
+- Multi-wallet accumulation detection.
+
+### Evaluation jobs
+- Daily PnL reconciliation.
+- Weekly wallet performance evaluation.
+- Monthly wallet ranking.
+- Data completeness checks.
+- Intelligence score recalculation.
+
+### Notification jobs
+- Event-based delivery.
+- Daily digest.
+- Weekly digest.
+- Failed delivery retries.
+- Duplicate notification prevention.
+
+Use idempotent processing, queue-based execution, retry/backoff and dead-letter queues.
+
+Never allow one failing wallet or data provider to stop the entire monitoring pipeline.
+
+---
+
+# 15. UI/UX REQUIREMENTS
+
+Use the existing Qubrix design system.
+
+The UI must be:
+
+- Professional fintech-grade.
+- Dark-terminal compatible.
+- Responsive.
+- Consistent with existing sidebar and workspace navigation.
+- Fast with large datasets.
+- Searchable and filterable.
+- Clear about real-time versus delayed data.
+- Clear about verified versus estimated metrics.
+
+## Main dashboard cards
+
+Display:
+
+- Total tracked wallets.
+- Newly discovered wallets.
+- Potentially profitable wallets.
+- Active smart money wallets.
+- Wallets accumulating tokens.
+- Large transaction alerts.
+- Exchange inflow alerts.
+- Exchange outflow alerts.
+- Newly discovered early buyers.
+- Average wallet intelligence score.
+
+## Wallet table
+
+Columns:
+
+- Wallet Address.
+- Network.
+- Classification.
+- Intelligence Score.
+- Confidence.
+- Tokens Investigated.
+- Profitable Positions.
+- Win Rate.
+- Realized PnL.
+- Last Activity.
+- Monitoring Status.
+- Actions.
+
+Actions:
+
+- Open Profile.
+- Monitor.
+- Pause Monitoring.
+- Configure Notifications.
+- Export Report.
+- Compare Wallet.
+- View Relationship Graph.
+
+---
+
+# 16. API ENDPOINTS
+
+Follow the existing Express routing conventions and authentication middleware.
+
+Suggested endpoint structure:
+
+### Wallet discovery
+- `GET /api/smart-wallet/profitable-hunter`
+- `POST /api/smart-wallet/discover`
+- `GET /api/smart-wallet/discoveries`
+- `GET /api/smart-wallet/discoveries/:id`
+
+### Wallet profiles
+- `GET /api/smart-wallet/wallets/:walletId/profile`
+- `GET /api/smart-wallet/wallets/:walletId/transactions`
+- `GET /api/smart-wallet/wallets/:walletId/holdings`
+- `GET /api/smart-wallet/wallets/:walletId/performance`
+- `GET /api/smart-wallet/wallets/:walletId/relationships`
+- `POST /api/smart-wallet/wallets/:walletId/monitor`
+- `DELETE /api/smart-wallet/wallets/:walletId/monitor`
+
+### Notifications
+- `GET /api/smart-wallet/notifications/connections`
+- `POST /api/smart-wallet/notifications/connections`
+- `POST /api/smart-wallet/notifications/connections/:id/test`
+- `PATCH /api/smart-wallet/notifications/connections/:id`
+- `DELETE /api/smart-wallet/notifications/connections/:id`
+- `GET /api/smart-wallet/notifications/rules`
+- `POST /api/smart-wallet/notifications/rules`
+- `GET /api/smart-wallet/notifications/deliveries`
+
+### Reports
+- `POST /api/smart-wallet/reports`
+- `GET /api/smart-wallet/reports`
+- `GET /api/smart-wallet/reports/:id`
+- `GET /api/smart-wallet/reports/:id/download`
+
+These are proposed route contracts. Adapt them to the actual existing application architecture and authorization model.
+
+---
+
+# 17. TESTING & ACCEPTANCE CRITERIA
+
+Do not mark the implementation complete just because the interface renders.
+
+Test the following:
+
+1. Correct Binance/Bybit spot-market validation.
+2. Correct token-to-contract matching.
+3. Multi-network token identity handling.
+4. Historical transaction retrieval.
+5. Correct buyer extraction from swap events.
+6. Accurate entry-price reconstruction.
+7. Partial sell accounting.
+8. FIFO realized PnL.
+9. Unrealized PnL.
+10. Transfer classification.
+11. Exchange wallet labeling.
+12. Repeat early buyer discovery.
+13. Wallet intelligence score calculation.
+14. Wallet relationship confidence.
+15. Duplicate transaction prevention.
+16. Live wallet monitoring.
+17. Discord webhook delivery.
+18. Telegram bot delivery.
+19. Email verification and delivery.
+20. Per-user notification isolation.
+21. Failed notification retries.
+22. Wallet report generation.
+23. PDF/XLSX/DOCX/CSV/JSON validity.
+24. Data completeness warnings.
+25. Access control and security tests.
+
+## Acceptance conditions
+
+- Existing Smart Wallet Intelligence functionality continues working.
+- No duplicate wallet records are generated.
+- All tracked wallets have network-aware identifiers.
+- Historical and live transactions are distinguishable.
+- PnL calculations have reproducible test cases.
+- Notification connections are isolated by account.
+- Failed data retrieval is reported transparently.
+- Reports contain source and coverage information.
+- No private keys or seed phrases are requested or stored.
+- No unverified real-world identity claims appear in profiles.
+
+---
+
+# 18. DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Before coding:
+
+1. Inspect the existing Smart Wallet Intelligence implementation.
+2. Inspect existing PostgreSQL tables and Drizzle schemas.
+3. Inspect existing data providers and API integrations.
+4. Inspect the existing notification system, email service and Telegram integration.
+5. Identify reusable components.
+6. Prepare a migration and implementation plan.
+
+Then implement in small, testable phases.
+
+Do not:
+- Rebuild the entire Qubrix application.
+- Duplicate existing features.
+- Hardcode fake transaction data.
+- Display invented wallet profitability.
+- Treat unavailable data as zero.
+- Use mock data in production.
+- Claim that a wallet belongs to a named individual.
+- Use an AI-generated estimate as verified transaction evidence.
+- Expose webhook URLs or bot tokens to frontend clients.
+
+Use the deterministic calculation engine for all financial metrics. AI can help explain wallet behaviour, summarize transaction patterns and produce research reports, but it must never invent missing transaction evidence or override deterministic calculations.
+
+At the end of each phase:
+
+- Run TypeScript checks.
+- Run database migration validation.
+- Run relevant unit and integration tests.
+- Verify UI functionality.
+- Verify existing features remain intact.
+- Report completed items, remaining work and known limitations.
+
+**Final expected outcome:** A production-ready Qubrix Smart Wallet Intelligence platform capable of discovering repeatedly successful early buyers, building evidence-backed wallet profiles, investigating their public transaction history, monitoring their future blockchain activity and delivering individually configured Discord, Telegram and email alerts—all through a secure, read-only intelligence architecture.
+
+**The system must optimize for evidence quality, reproducibility and historical performance—not simply the number of wallets discovered or alerts generated.**

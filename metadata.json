@@ -1,0 +1,6 @@
+{
+  "name": "AetherQuant Terminal",
+  "description": "AI-Powered Cryptocurrency Market Intelligence, Quantitative Analysis & Price Prediction Terminal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
